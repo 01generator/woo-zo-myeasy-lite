@@ -1,0 +1,14 @@
+{
+  "name": "01generator/woo-zo-myeasy-lite",
+  "description": "Easy Mail voucher and shipment automation for WooCommerce.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "config": {
+    "prepend-autoloader": false,
+    "autoloader-suffix": "woozomyeasylite"
+  },
+  "require": {
+    "jurosh/pdf-merge": "^2.1",
+    "setasign/fpdi": "^2.6.7"
+  }
+}

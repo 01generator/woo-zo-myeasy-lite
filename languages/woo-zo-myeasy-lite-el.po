@@ -1,0 +1,582 @@
+# Copyright (C) 2026 01generator
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: MyEasy Lite 0.1.3\n"
+"Report-Msgid-Bugs-To: support@01generator.com\n"
+"POT-Creation-Date: 2026-08-11T09:35:26+00:00\n"
+"PO-Revision-Date: 2026-08-25 12:00+0300\n"
+"Last-Translator: 01generator <info@01generator.com>\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: woo-zo-myeasy-lite\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: woo-zo-myeasy-lite.php admin/class-woo-zo-myeasy-lite-admin.php:100
+#: admin/class-woo-zo-myeasy-lite-admin.php:101
+#: admin/class-woo-zo-myeasy-lite-admin.php:116
+#: admin/class-woo-zo-myeasy-lite-settings.php:50
+#: admin/class-woo-zo-myeasy-lite-settings.php:52
+msgid "MyEasy Lite"
+msgstr "MyEasy Lite"
+
+#. Plugin URI of the plugin
+#: woo-zo-myeasy-lite.php
+msgid "https://github.com/01generator/woo-zo-myeasy-lite"
+msgstr "https://github.com/01generator/woo-zo-myeasy-lite"
+
+#. Description of the plugin
+#: woo-zo-myeasy-lite.php
+msgid ""
+"Create, print, and manually track Easy Mail vouchers from WooCommerce orders."
+msgstr ""
+"Δημιουργήστε, εκτυπώστε και παρακολουθήστε χειροκίνητα voucher Easy Mail από "
+"τις παραγγελίες WooCommerce."
+
+#. Author of the plugin
+#: woo-zo-myeasy-lite.php
+msgid "01generator"
+msgstr "01generator"
+
+#. Author URI of the plugin
+#: woo-zo-myeasy-lite.php
+msgid "https://01generator.com"
+msgstr "https://01generator.com"
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:81
+msgid "Cancel voucher"
+msgstr "Ακύρωση Voucher"
+
+#. translators: %s: Easy Mail voucher number.
+#: admin/class-woo-zo-myeasy-lite-admin.php:83
+#, php-format
+msgid "Are you sure you want to cancel voucher #%s?"
+msgstr "Είστε σίγουρος ότι θέλετε να ακυρώσετε το κουπόνι #%s"
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:84
+msgid "Are you sure you want to cancel this voucher?"
+msgstr "Είστε σίγουροι ότι θέλετε να ακυρώσετε αυτό το κουπόνι"
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:85
+#: admin/class-woo-zo-myeasy-lite-settings.php:109
+#: admin/class-woo-zo-myeasy-lite-settings.php:110
+#: admin/class-woo-zo-myeasy-lite-settings.php:115
+#: admin/class-woo-zo-myeasy-lite-settings.php:116
+#: admin/class-woo-zo-myeasy-lite-settings.php:121
+#: admin/class-woo-zo-myeasy-lite-settings.php:122
+#: admin/class-woo-zo-myeasy-lite-settings.php:127
+#: admin/class-woo-zo-myeasy-lite-settings.php:128
+#: admin/class-woo-zo-myeasy-lite-settings.php:133
+#: admin/class-woo-zo-myeasy-lite-settings.php:134
+#: admin/class-woo-zo-myeasy-lite-settings.php:139
+#: admin/class-woo-zo-myeasy-lite-settings.php:140
+#: admin/class-woo-zo-myeasy-lite-settings.php:146
+#: admin/class-woo-zo-myeasy-lite-settings.php:152
+#: admin/class-woo-zo-myeasy-lite-settings.php:158
+#: admin/class-woo-zo-myeasy-lite-settings.php:164
+msgid "Yes"
+msgstr "Ναι"
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:86
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:87
+msgid "Action completed."
+msgstr "Η δράση ολοκληρώθηκε."
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:88
+msgid "Request failed."
+msgstr "Το αίτημα απέτυχε."
+
+#: admin/class-woo-zo-myeasy-lite-admin.php:138
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:36
+msgid "Permission denied."
+msgstr "Άδεια απορρίπτεται."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:56
+msgid "Nothing was saved."
+msgstr "Τίποτα δεν σώθηκε."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:60
+msgid "COD option saved."
+msgstr "Η επιλογή COD αποθηκεύτηκε."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:61
+msgid "Parcels saved."
+msgstr "Σώζονται δέματα."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:62
+msgid "Weight saved."
+msgstr "Εξοικονόμηση βάρους."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:63
+msgid "Comment saved."
+msgstr "Το σχόλιο αποθηκεύτηκε."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:64
+msgid "Saturday delivery option saved."
+msgstr "Η επιλογή παράδοσης του Σαββάτου αποθηκεύτηκε."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:67
+msgid "Saved."
+msgstr "Αποθηκεύτηκε."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:100
+msgid "The voucher PDF could not be generated."
+msgstr "Το παραστατικό PDF δεν μπόρεσε να δημιουργηθεί."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:104
+msgid "Voucher reprinted."
+msgstr "Ανατύπωση παραστατικού."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:104
+msgid "Voucher created."
+msgstr "Δημιουργήθηκε κουπόνι."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:130
+msgid "Voucher canceled."
+msgstr "Το κουπόνι ακυρώθηκε."
+
+#: admin/class-woo-zo-myeasy-lite-ajax.php:166
+msgid "Generated PDFs were deleted."
+msgstr "Τα παραγόμενα PDF διαγράφηκαν."
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:39
+msgid "Order context could not be resolved."
+msgstr "Το πλαίσιο της παραγγελίας δεν μπόρεσε να επιλυθεί."
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:54
+msgid "Reference"
+msgstr "Αναφορά"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:64
+msgid "Tracking Status"
+msgstr "Κατάσταση παρακολούθησης"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:70
+msgid "COD"
+msgstr "COD"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:74
+msgid "Parcels"
+msgstr "Πακέτα"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:78
+msgid "Weight"
+msgstr "Βάρος"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:83
+msgid "Saturday Delivery"
+msgstr "Παράδοση Σάββατο"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:87
+msgid "Comment"
+msgstr "Σχόλιο"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:96
+#: admin/class-woo-zo-myeasy-lite-settings.php:108
+msgid "Create & Print Voucher"
+msgstr "Εκτύπωση Voucher"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:101
+msgid "Track Voucher"
+msgstr "Track Voucher"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:105
+msgid "Cancel Voucher"
+msgstr "Ακύρωση Voucher"
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:113
+#: admin/class-woo-zo-myeasy-lite-settings.php:178
+msgid ""
+"Upgrade now and send automated email with the voucher number. Track your "
+"orders via CRON and mass print multiple vouchers in a few clicks."
+msgstr ""
+"Αναβαθμίστε τώρα και στείλτε αυτοματοποιημένο email με τον αριθμό του "
+"voucher. Παρακολουθήστε τις παραγγελίες σας μέσω CRON και εκτυπώστε μαζικά "
+"πολλαπλά voucher με λίγα κλικ."
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:116
+#: admin/class-woo-zo-myeasy-lite-settings.php:181
+msgid "You can find the Pro version here."
+msgstr "Μπορείτε να βρείτε την έκδοση Pro εδώ."
+
+#: admin/class-woo-zo-myeasy-lite-order-metabox.php:122
+msgid "Processing request..."
+msgstr "Επεξεργασία αιτήματος..."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:40
+msgid "Settings saved."
+msgstr "Οι ρυθμίσεις αποθηκεύονται."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:53
+msgid ""
+"Single-order shipment workflow for WooCommerce with a clean upgrade path to "
+"the full Pro feature set."
+msgstr ""
+"Ροή εργασιών αποστολής μίας παραγγελίας για το WooCommerce με καθαρή πορεία "
+"αναβάθμισης προς το πλήρες σύνολο λειτουργιών Pro."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:61
+msgid "Credentials"
+msgstr "Διαπιστευτήρια"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:62
+msgid ""
+"Store the Easy Mail SOAP credentials required to create, print, and track "
+"vouchers."
+msgstr ""
+"Αποθηκεύστε τα στοιχεία σύνδεσης SOAP της Easy Mail που απαιτούνται για τη "
+"δημιουργία, εκτύπωση και παρακολούθηση voucher."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:65
+msgid "Environment"
+msgstr "Περιβάλλον"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:65
+msgid "Production"
+msgstr "Παραγωγή"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:65
+msgid "Development / Test"
+msgstr "Ανάπτυξη / Δοκιμή"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:65
+msgid ""
+"Easy Mail provides separate credentials for the test and production "
+"environments. Update the credentials when switching environments."
+msgstr ""
+"Η Easy Mail παρέχει διαφορετικά στοιχεία σύνδεσης για τα περιβάλλοντα "
+"δοκιμών και παραγωγής. Ενημερώστε τα στοιχεία όταν αλλάζετε περιβάλλον."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:66
+msgid "API Username"
+msgstr "Όνομα χρήστη API"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:67
+msgid "API Password"
+msgstr "Κωδικός πρόσβασης API"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:73
+msgid "Voucher Settings"
+msgstr "Ρυθμίσεις Voucher"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:74
+msgid ""
+"Configure the single-order voucher tools and the Easy Mail print template "
+"used when generating labels."
+msgstr ""
+"Ρυθμίστε τα εργαλεία voucher μεμονωμένης παραγγελίας και το πρότυπο "
+"εκτύπωσης Easy Mail που χρησιμοποιείται για τη δημιουργία ετικετών."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:77
+msgid "Paper Format"
+msgstr "Μορφή χαρτιού"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:77
+msgid "A4"
+msgstr "A4"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:77
+msgid "A6"
+msgstr "A6"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:77
+msgid "Envelope"
+msgstr "Φάκελος"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:77
+msgid "Choose an Easy Mail PDF format supported by the Shipping web service."
+msgstr ""
+"Επιλέξτε μία μορφή PDF της Easy Mail που υποστηρίζεται από το web service "
+"Shipping."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:83
+msgid "PDF Settings"
+msgstr "Ρυθμίσεις PDF"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:84
+msgid ""
+"Manage the locally generated voucher PDFs stored in the WordPress uploads "
+"folder."
+msgstr ""
+"Διαχειριστείτε τα τοπικά παραγόμενα PDF παραστατικών που είναι αποθηκευμένα "
+"στο φάκελο WordPress uploads."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:87
+msgid "Generated PDFs"
+msgstr "Παραγόμενα PDF"
+
+#. translators: %d: Number of stored PDF files.
+#: admin/class-woo-zo-myeasy-lite-settings.php:87
+#, php-format
+msgid "Stored files: %d"
+msgstr "Αποθηκευμένα αρχεία: %d"
+
+#. translators: %d: Number of stored PDF files.
+#: admin/class-woo-zo-myeasy-lite-settings.php:87
+msgid "Clear Generated PDFs"
+msgstr "Εκκαθάριση παραγόμενων PDF"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:93
+msgid "Lite vs Pro"
+msgstr "Lite vs Pro"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:94
+msgid ""
+"The Lite version already covers the single-order workflow. Use this table to "
+"see exactly what expands in Pro."
+msgstr ""
+"Η έκδοση Lite καλύπτει ήδη τη ροή εργασιών μίας παραγγελίας. Χρησιμοποιήστε "
+"αυτόν τον πίνακα για να δείτε τι ακριβώς επεκτείνεται στην Pro."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:100
+msgid "Feature / Function"
+msgstr "Χαρακτηριστικό / Λειτουργία"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:101
+msgid "Lite"
+msgstr "Lite"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:102
+msgid "Pro"
+msgstr "Pro"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:103
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:111
+msgid ""
+"Create a shipment from the order screen and open the generated PDF label in "
+"a new tab for immediate printing."
+msgstr ""
+"Δημιουργήστε μια αποστολή από την οθόνη παραγγελίας και ανοίξτε την ετικέτα "
+"PDF που δημιουργήθηκε σε νέα καρτέλα για άμεση εκτύπωση."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:114
+msgid "Remote Voucher Cancellation"
+msgstr "Απομακρυσμένη ακύρωση voucher"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:117
+msgid ""
+"Cancel a voucher remotely using the voucher number returned by Easy Mail."
+msgstr ""
+"Ακυρώστε απομακρυσμένα ένα voucher χρησιμοποιώντας τον αριθμό που επέστρεψε "
+"η Easy Mail."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:120
+msgid "Manual Tracking"
+msgstr "Χειροκίνητη παρακολούθηση"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:123
+msgid ""
+"Request and store the latest carrier tracking message manually from the "
+"order page."
+msgstr ""
+"Ζητήστε και αποθηκεύστε χειροκίνητα το τελευταίο μήνυμα παρακολούθησης του "
+"μεταφορέα από τη σελίδα παραγγελίας."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:126
+msgid "Order Page Shipment Options"
+msgstr "Σελίδα παραγγελίας Επιλογές αποστολής"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:129
+msgid ""
+"Edit COD, parcels, weight, comment and other supported carrier options "
+"inline on each order."
+msgstr ""
+"Επεξεργαστείτε την αντικαταβολή, τα δέματα, το βάρος, το σχόλιο και άλλες "
+"υποστηριζόμενες επιλογές μεταφορέα σε κάθε παραγγελία."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:132
+msgid "Print Template Choice"
+msgstr "Επιλογή προτύπου εκτύπωσης"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:135
+msgid "Select A4, A6, or envelope PDF output from the plugin settings."
+msgstr "Επιλέξτε έξοδο PDF A4, A6 ή φακέλου από τις ρυθμίσεις του προσθέτου."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:138
+msgid "Manual PDF Cleanup"
+msgstr "Χειροκίνητος καθαρισμός PDF"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:141
+msgid ""
+"Delete all locally stored generated PDFs from the settings page whenever you "
+"want."
+msgstr ""
+"Διαγράψτε όλα τα τοπικά αποθηκευμένα παραγόμενα PDF από τη σελίδα ρυθμίσεων "
+"όποτε θέλετε."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:144
+msgid "Mass Printing"
+msgstr "Μαζική εκτύπωση"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:145
+#: admin/class-woo-zo-myeasy-lite-settings.php:151
+#: admin/class-woo-zo-myeasy-lite-settings.php:157
+#: admin/class-woo-zo-myeasy-lite-settings.php:163
+msgid "No"
+msgstr "Όχι"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:147
+msgid ""
+"Print multiple selected orders in batches and generate one final merged PDF "
+"file."
+msgstr ""
+"Εκτυπώστε πολλαπλές επιλεγμένες παραγγελίες σε παρτίδες και δημιουργήστε ένα "
+"τελικό συγχωνευμένο αρχείο PDF."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:150
+msgid "CRON Tracking"
+msgstr "Παρακολούθηση CRON"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:153
+msgid ""
+"Run scheduled tracking updates through a tokenized endpoint and optional "
+"server cron job."
+msgstr ""
+"Εκτελέστε προγραμματισμένες ενημερώσεις εντοπισμού μέσω ενός τερματικού "
+"σημείου με κωδικό και μιας προαιρετικής εργασίας cron του διακομιστή."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:156
+msgid "Automatic Status Changes"
+msgstr "Αυτόματες αλλαγές κατάστασης"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:159
+msgid ""
+"Update WooCommerce order statuses automatically when shipments are created, "
+"delivered, or marked late."
+msgstr ""
+"Ενημερώστε αυτόματα τις καταστάσεις των παραγγελιών του WooCommerce όταν "
+"δημιουργούνται, παραδίδονται ή χαρακτηρίζονται καθυστερημένες οι αποστολές."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:162
+msgid "Customer Emails"
+msgstr "Ηλεκτρονικά μηνύματα πελατών"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:165
+msgid ""
+"Send in-transit and thank-you emails using WooCommerce email classes and "
+"automation rules."
+msgstr ""
+"Στείλτε μηνύματα ηλεκτρονικού ταχυδρομείου κατά τη μεταφορά και ευχαριστήρια "
+"μηνύματα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας κατηγορίες ηλεκτρονικού "
+"ταχυδρομείου και κανόνες αυτοματισμού του WooCommerce."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:168
+msgid "Automatic PDF Cleanup"
+msgstr "Αυτόματος καθαρισμός PDF"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:169
+msgid "Manual only"
+msgstr "Μόνο χειροκίνητο"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:170
+msgid "Automatic + Manual"
+msgstr "Αυτόματο + Χειροκίνητο"
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:171
+msgid ""
+"Delete old generated PDF files automatically after the number of days you "
+"configure."
+msgstr ""
+"Διαγράψτε αυτόματα τα παλιά αρχεία PDF που δημιουργήθηκαν μετά από τον "
+"αριθμό ημερών που έχετε ρυθμίσει."
+
+#: admin/class-woo-zo-myeasy-lite-settings.php:187
+msgid "Save Settings"
+msgstr "Αποθήκευση ρυθμίσεων"
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:40
+msgid "The PHP SOAP extension is required to communicate with Easy Mail."
+msgstr ""
+"Η επέκταση SOAP της PHP απαιτείται για την επικοινωνία με την Easy Mail."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:45
+msgid "Easy Mail credentials are not configured yet."
+msgstr "Τα στοιχεία σύνδεσης Easy Mail δεν έχουν ρυθμιστεί ακόμη."
+
+#. translators: %s: SOAP transport error returned while contacting Easy Mail.
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:99
+#, php-format
+msgid "Easy Mail communication failed: %s"
+msgstr "Η επικοινωνία με την Easy Mail απέτυχε: %s"
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:242
+msgid "The order could not be loaded."
+msgstr "Η παραγγελία δεν μπόρεσε να φορτωθεί."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:262
+msgid ""
+"The order is missing recipient name, address, city, postcode, or telephone."
+msgstr ""
+"Από την παραγγελία λείπει το όνομα, η διεύθυνση, η πόλη, ο ταχυδρομικός "
+"κώδικας ή το τηλέφωνο του παραλήπτη."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:342
+msgid "Easy Mail did not create the voucher."
+msgstr "Η Easy Mail δεν δημιούργησε το voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:349
+msgid "Easy Mail did not return a voucher number."
+msgstr "Η Easy Mail δεν επέστρεψε αριθμό voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:361
+msgid "Voucher created successfully."
+msgstr "Το κουπόνι δημιουργήθηκε με επιτυχία."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:421
+msgid "Easy Mail returned invalid PDF data."
+msgstr "Η Easy Mail επέστρεψε μη έγκυρα δεδομένα PDF."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:435
+msgid "Easy Mail could not generate the voucher PDF."
+msgstr "Η Easy Mail δεν μπόρεσε να δημιουργήσει το PDF του voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:446
+msgid "Easy Mail did not return a printable voucher PDF."
+msgstr "Η Easy Mail δεν επέστρεψε εκτυπώσιμο PDF voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:464
+msgid "There is no voucher to print."
+msgstr "Δεν υπάρχει voucher για εκτύπωση."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:535
+msgid "There is no voucher to cancel."
+msgstr "Δεν υπάρχει voucher για ακύρωση."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:557
+msgid "Easy Mail could not cancel the voucher."
+msgstr "Η Easy Mail δεν μπόρεσε να ακυρώσει το voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:564
+msgid "Voucher canceled successfully."
+msgstr "Το voucher ακυρώθηκε επιτυχώς."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:574
+msgid "There is no voucher to track."
+msgstr "Δεν υπάρχει voucher για παρακολούθηση."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:591
+msgid "Easy Mail did not return tracking data for this voucher."
+msgstr "Η Easy Mail δεν επέστρεψε δεδομένα παρακολούθησης για αυτό το voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:603
+msgid "Easy Mail did not return tracking checkpoints for this voucher."
+msgstr ""
+"Η Easy Mail δεν επέστρεψε checkpoints παρακολούθησης για αυτό το voucher."
+
+#: includes/class-woo-zo-myeasy-lite-myeasy-adapter.php:623
+msgid "Tracking updated."
+msgstr "Η παρακολούθηση ενημερώθηκε."
